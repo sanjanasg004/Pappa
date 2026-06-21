@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>To The Best Father In The World ❤️</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Segoe UI',sans-serif;
+}
+
+body{
+background:linear-gradient(135deg,#0f172a,#1e293b);
+color:white;
+overflow-x:hidden;
+text-align:center;
+}
+
+.hero{
+min-height:100vh;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+padding:30px;
+}
+
+h1{
+font-size:3.5rem;
+color:gold;
+margin-bottom:20px;
+animation:glow 2s infinite alternate;
+}
+
+.subtitle{
+font-size:1.2rem;
+color:#d1d5db;
+margin-bottom:30px;
+max-width:700px;
+}
+
+button{
+padding:15px 35px;
+border:none;
+border-radius:40px;
+background:gold;
+color:black;
+font-size:18px;
+font-weight:bold;
+cursor:pointer;
+transition:0.3s;
+}
+
+button:hover{
+transform:scale(1.1);
+}
+
+#message{
+display:none;
+max-width:800px;
+margin-top:40px;
+font-size:1.2rem;
+line-height:2;
+white-space:pre-line;
+padding:20px;
+}
+
+.gallery{
+padding:60px 20px;
+}
+
+.gallery h2{
+color:gold;
+font-size:2.5rem;
+margin-bottom:30px;
+}
+
+.photos{
+display:flex;
+flex-wrap:wrap;
+justify-content:center;
+gap:20px;
+}
+
+.photos img{
+width:260px;
+height:260px;
+object-fit:cover;
+border-radius:20px;
+border:3px solid gold;
+box-shadow:0 0 20px rgba(255,215,0,0.3);
+transition:0.4s;
+}
+
+.photos img:hover{
+transform:scale(1.08);
+}
+
+.footer{
+margin:60px 20px;
+font-size:1.5rem;
+color:gold;
+}
+
+.hearts span{
+position:fixed;
+bottom:-50px;
+font-size:30px;
+animation:float 10s linear infinite;
+}
+
+.hearts span:nth-child(1){left:10%;}
+.hearts span:nth-child(2){left:25%;animation-delay:2s;}
+.hearts span:nth-child(3){left:45%;animation-delay:4s;}
+.hearts span:nth-child(4){left:65%;animation-delay:6s;}
+.hearts span:nth-child(5){left:85%;animation-delay:8s;}
+
+@keyframes glow{
+from{
+text-shadow:0 0 10px white;
+}
+to{
+text-shadow:0 0 30px gold;
+}
+}
+
+@keyframes float{
+0%{
+transform:translateY(0);
+opacity:0;
+}
+50%{
+opacity:1;
+}
+100%{
+transform:translateY(-110vh);
+opacity:0;
+}
+}
+
+@media(max-width:768px){
+
+h1{
+font-size:2.3rem;
+}
+
+.photos img{
+width:90%;
+height:auto;
+}
+
+}
+
+#musicBtn{
+    position:fixed;
+    top:20px;
+    right:20px;
+    padding:10px 20px;
+    border:none;
+    border-radius:30px;
+    background:gold;
+    color:black;
+    font-weight:bold;
+    cursor:pointer;
+    z-index:1000;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="hero">
+
+<h1>To The Best Father In The World ❤️</h1>
+
+<p class="subtitle">
+A small surprise for the man who means the world to me.
+</p>
+
+<button onclick="showMessage()">
+Open Your Surprise 🎁
+</button>
+
+<div id="message"></div>
+
+</div>
+
+<section class="gallery">
+
+<h2>📸 Memories With Pappa</h2>
+
+<div class="photos">
+<img src="photo1.jpeg" alt="">
+<img src="photo2.jpeg" alt="">
+<img src="photo3.jpeg" alt="">
+<img src="photo4.jpeg" alt="">
+<img src="photo5.jpeg" alt="">
+</div>
+
+</section>
+
+<div class="footer">
+Your Lovely Daughter,<br>
+Sanjana ❤️
+</div>
+
+<div class="hearts">
+<span>❤️</span>
+<span>❤️</span>
+<span>❤️</span>
+<span>❤️</span>
+<span>❤️</span>
+</div>
+
+<script>
+
+const text = `
+
+Dear Pappa,
+
+Today, I just want to say thank you.
+
+Thank you for every sacrifice you made for our family.
+Thank you for every lesson you taught me.
+Thank you for always standing by my side.
+
+You worked hard so that I could dream bigger.
+You supported me when I was afraid.
+You believed in me when I doubted myself.
+
+You are not just my father.
+
+You are my first hero,
+my greatest teacher,
+my strongest supporter,
+and my forever inspiration.
+
+Every achievement in my life carries a part of your love and guidance.
+
+No matter how old I become,
+I will always be your little girl.
+
+Happy Father's Day ❤️
+
+I love you more than words can express.
+
+`;
+
+function showMessage(){
+
+const message = document.getElementById("message");
+
+message.style.display = "block";
+message.innerHTML = "";
+
+let i = 0;
+
+const typing = setInterval(() => {
+
+message.innerHTML += text.charAt(i);
+
+i++;
+
+if(i >= text.length){
+clearInterval(typing);
+}
+
+},40);
+
+}
+
+function playMusic() {
+    const music = document.getElementById("bgMusic");
+
+    if (music.paused) {
+        music.play();
+        document.getElementById("musicBtn").innerHTML = "⏸ Pause Music";
+    } else {
+        music.pause();
+        document.getElementById("musicBtn").innerHTML = "🎵 Play Music";
+    }
+}
+
+</script>
+
+<audio id="bgMusic" loop>
+    <source src="music.mp4" type="audio/mpeg">
+</audio>
+
+<button id="musicBtn" onclick="playMusic()">
+    🎵 Play Music
+</button>
+
+</body>
+</html>
